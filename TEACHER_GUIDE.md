@@ -216,4 +216,4 @@ The game requires no accounts and collects no personal information. Adult guidan
 
 ## 11. Teaching philosophy and project scope
 
-PyQuest demonstrates an approach to programming education grounded in familiar analogies, structured practice, encouragement and active experimentation. The goal is to help young learners understand why code works and develop confidence in solving problems. It is a portfolio teaching resource and has not been formally classroom-tested; adapt activities and gather feedback before broader use.
+PyQuest is an open-source educational project and teaching portfolio resource designed to demonstrate how Python programming can be introduced to young learners through interactive gameplay, real-world analogies, and structured learning activities.
