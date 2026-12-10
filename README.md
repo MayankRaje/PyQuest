@@ -66,6 +66,14 @@ No account, backend, analytics or personal details are required. All visuals are
 
 See [TEACHER_GUIDE.md](TEACHER_GUIDE.md) for age adaptations, lesson objectives, explanations, demo structure, and reflection questions.
 
-## Portfolio note
+## Educational Purpose
 
-This is a demonstration of curriculum design and software development, not evidence of prior classroom teaching or measured learning outcomes. The project is intended to be reviewed, adapted and understood by its portfolio owner before presenting it.
+PyQuest is an open-source educational project designed to make Python
+programming accessible and engaging for children aged 5–11 through
+interactive gameplay, visual analogies, and coding challenges.
+
+The project showcases a combination of Python development, curriculum
+design, gamified learning, and beginner-friendly instructional strategies.
+
+For detailed lesson plans, teaching methodologies, and learning
+activities, refer to the [Teacher's Guide](TEACHER_GUIDE.md).
